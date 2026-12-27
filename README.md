@@ -27,8 +27,13 @@ What it adds over calling the tool by hand:
 - **Typed result** — value, printed output and error come back as separate fields
 - **Registry** — the image knows which tools are installed, without a manual list
 
-Each tool is a separate package that requires this one. The tool packages
-(Python, C, Rust, Node, Lua, Shell, SQL, Nix) are not published yet.
+Each tool is a separate package that requires this one.
+
+## Plugins
+
+Pending.
+
+You are invited to create your own.
 
 ## Prerequisites
 
